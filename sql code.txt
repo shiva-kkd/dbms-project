@@ -1,0 +1,63 @@
+http://localhost/skill_exchange/
+
+mysql -u root -p
+USE skill_exchange;
+
+-- Delete data from all tables
+DELETE FROM messages;
+DELETE FROM feedback;
+DELETE FROM matches;
+DELETE FROM user_skills_offered;
+DELETE FROM user_skills_wanted;
+DELETE FROM users;
+
+-- Reset auto-increment counters
+ALTER TABLE messages AUTO_INCREMENT = 1;
+ALTER TABLE feedback AUTO_INCREMENT = 1;
+ALTER TABLE matches AUTO_INCREMENT = 1;
+ALTER TABLE user_skills_offered AUTO_INCREMENT = 1;
+ALTER TABLE user_skills_wanted AUTO_INCREMENT = 1;
+ALTER TABLE users AUTO_INCREMENT = 1;
+
+php -r "echo password_hash('hello123', PASSWORD_DEFAULT);"
+
+INSERT INTO users (name, email, password) 
+VALUES ('Test', 'test@email.com', '$2y$10$hashedpasswordexample');
+
+INSERT INTO users (name, email, password, location, bio, created_at) 
+VALUES (
+    'Sarah Wilson', 
+    'sarah@email.com', 
+    '$2y$10$hashedpassword', 
+    'California', 
+    'Language teacher and yoga enthusiast',
+    NOW()
+);
+
+User 1: Alex Johnson
+Email: alex@email.com
+
+Password: alex123
+
+Location: New York
+
+Bio: "Web developer and photographer"
+
+User 2: Sarah Wilson
+Email: sarah@email.com
+
+Password: sarah123
+
+Location: California
+
+Bio: "Language teacher and yoga instructor"
+
+User 3: Mike Chen
+Email: mike@email.com
+
+Password: mike123
+
+Location: Texas
+
+Bio: "Chef and music enthusiast"
+

@@ -105,7 +105,7 @@ try {
     </div>
 
     <!-- Quick Stats -->
-    <div class="stats-grid">
+    <!-- <div class="stats-grid">
         <div class="stat-card">
             <h4>Skills I Offer</h4>
             <div class="stat-number"><?php echo count($offered_skills); ?></div>
@@ -115,10 +115,19 @@ try {
             <div class="stat-number"><?php echo count($wanted_skills); ?></div>
         </div>
         <div class="stat-card">
-            <h4>Potential Matches</h4>
+            <h4>no.of users</h4>
             <div class="stat-number"><?php echo count($potential_matches); ?></div>
         </div>
-    </div>
+    </div> -->
+
+        <div class="stat-card">
+            <h4>Skills I Offer</h4>
+            <div class="stat-number"><?php echo count($offered_skills); ?></div>
+        </div>
+        <div class="stat-card">
+            <h4>Skills I Want</h4>
+            <div class="stat-number"><?php echo count($wanted_skills); ?></div>
+        </div>
 
     <!-- Potential Matches Section
     <?php if (!empty($potential_matches)): ?>
